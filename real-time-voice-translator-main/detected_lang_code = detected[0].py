@@ -8,6 +8,7 @@ from io import BytesIO
 import os
 import webbrowser
 import subprocess
+import speech_recognition as sr
 
 # Path to your app
 APP_PATH = r"C:\Users\Yuva\Desktop\Python\real-time-voice-translator-main\app.py"
@@ -107,3 +108,4 @@ if st.button("Start Listening") or audio_file:
 # Footer
 st.markdown("---")
 st.write("Powered by Google Speech Recognition, Deep Translator, and gTTS.")
+
